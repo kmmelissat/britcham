@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef } from "react";
-import { gsap, MOTION_OK, SplitText, useGSAP } from "@/lib/gsap";
+import { ENTER, gsap, MOTION_OK, SplitText, useGSAP } from "@/lib/gsap";
 
 export function SplitHeading({ text, as: Tag = "h2", className }: { text: string; as?: "h1" | "h2" | "h3"; className?: string }) {
   const ref = useRef<HTMLHeadingElement>(null);
@@ -15,9 +15,10 @@ export function SplitHeading({ text, as: Tag = "h2", className }: { text: string
         onSplit: (self) =>
           gsap.from(self.words, {
             yPercent: 100,
-            stagger: 0.05,
-            duration: 0.7,
-            scrollTrigger: { trigger: ref.current, start: "top 85%", once: true },
+            stagger: 0.04,
+            duration: ENTER.duration,
+            ease: ENTER.ease,
+            scrollTrigger: { trigger: ref.current, start: ENTER.start, once: true },
           }),
       });
       return () => split.revert();

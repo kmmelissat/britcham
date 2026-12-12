@@ -2,5 +2,23 @@
   "language": "Idioma",
   "skip": "Saltar al contenido",
   "nav": "Principal",
-  "menu": "Menú"
+  "menu": "Menú",
+  "carousel": {
+    "previous": "Foto anterior",
+    "next": "Foto siguiente",
+    "pause": "Pausar",
+    "play": "Reproducir",
+    "photo": "Foto"
+  },
+  "contact": {
+    "title": "Contáctenos",
+    "name": "Nombre",
+    "email": "E-mail",
+    "message": "Mensaje",
+    "send": "Enviar",
+    "sending": "Enviando…",
+    "sent": "Gracias, su mensaje fue enviado.",
+    "invalid": "Revise los campos e intente de nuevo.",
+    "error": "No se pudo enviar el mensaje. Escríbanos a"
+  }
 }

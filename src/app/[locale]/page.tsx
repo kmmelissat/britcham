@@ -1,13 +1,13 @@
 import type { Metadata } from "next";
 import { setRequestLocale } from "next-intl/server";
 import { home, homeMeta } from "@content/home";
-import { contact, site, SITE_URL } from "@content/site";
-import { Marquee } from "@/components/animation/Marquee";
+import { contact, SITE_URL } from "@content/site";
 import { Benefits } from "@/components/home/Benefits";
 import { Committees } from "@/components/home/Committees";
+import { Contact } from "@/components/home/Contact";
 import { Events } from "@/components/home/Events";
 import { Hero } from "@/components/home/Hero";
-import { Highlights } from "@/components/home/Highlights";
+import { Guide } from "@/components/home/Guide";
 import { News } from "@/components/home/News";
 import { JsonLd } from "@/components/seo/JsonLd";
 import type { Locale } from "@/i18n/routing";
@@ -38,13 +38,9 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
   const locale = (await params).locale as Locale;
   setRequestLocale(locale);
   const content = home[locale];
+  // The other slides repeat what the Events and News sections already list; only the guide is unique.
   const [intro, ...rest] = content.slides;
-  // Two slide images are broken at the source: fall back to the same article's news image.
-  const highlights = rest.map((slide) => ({
-    ...slide,
-    image: slide.image ?? content.news.items.find((n) => n.href === slide.cta.href)?.image ?? null,
-  }));
-  const membership = site[locale].nav.find((item) => item.href?.includes("/membres") || item.href?.includes("/membership"))!;
+  const guide = rest.find((slide) => slide.cta.href.endsWith(".pdf"));
 
   return (
     <>
@@ -60,13 +56,13 @@ export default async function HomePage({ params }: PageProps<"/[locale]">) {
           sameAs: contact.social.map((s) => s.href),
         }}
       />
-      <Hero slide={intro} membership={{ label: membership.label, href: membership.href! }} />
-      <Highlights slides={highlights} />
-      <Marquee words={content.committees.items.map((c) => c.title)} />
+      <Hero slide={intro} />
       <Benefits {...content.benefits} />
-      <Events {...content.events} />
       <Committees {...content.committees} />
+      <Events {...content.events} />
       <News {...content.news} />
+      {guide && <Guide slide={guide} />}
+      <Contact />
     </>
   );
 }

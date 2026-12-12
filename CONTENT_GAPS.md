@@ -13,7 +13,7 @@
 ## Home en general
 - Eventos: el más reciente es de agosto de 2024, pero el título dice "que estamos preparando".
 - El boletín destacado es de septiembre de 2024.
-- El formulario de contacto junto al pie requiere JavaScript y no se pudo extraer. No está migrado.
+- El formulario de contacto (Ninja Forms) se recreó. En inglés el sitio actual muestra las etiquetas en español; aquí se tradujeron.
 - Las imágenes no tienen texto alternativo, salvo las de eventos y noticias.
 - Los textos mezclan "BRITCHAM", "BritCham" y "Britcham".
 - Falta revisar ortografía: "comites", "tecnologicos", "Promueve la innovación y de avances".

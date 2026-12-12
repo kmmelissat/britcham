@@ -1,6 +1,5 @@
 import Image from "next/image";
 import { SplitHeading } from "@/components/animation/SplitHeading";
-import { ImageReveal } from "@/components/animation/ImageReveal";
 import { StaggerGroup } from "@/components/animation/StaggerGroup";
 import type { HomeContent } from "@content/types";
 
@@ -21,9 +20,9 @@ export function Events({ title, intro, items, more }: HomeContent["events"]) {
           {items.map((item) => (
             <li key={item.href}>
               <article className="group relative">
-                <ImageReveal className="relative aspect-[2/1] overflow-hidden bg-surface">
+                <div className="relative aspect-[2/1] overflow-hidden bg-surface">
                   <Image src={item.image} alt={item.alt} fill sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-105" />
-                </ImageReveal>
+                </div>
                 <h3 className="mt-5 text-lg font-bold leading-snug group-hover:text-red">
                   <a href={item.href} className="card-link">
                     {item.title}

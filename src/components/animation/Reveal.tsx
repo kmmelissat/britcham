@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, type ReactNode } from "react";
-import { gsap, MOTION_OK, useGSAP } from "@/lib/gsap";
+import { ENTER, gsap, MOTION_OK, useGSAP } from "@/lib/gsap";
 
 export function Reveal({ children, delay = 0, className }: { children: ReactNode; delay?: number; className?: string }) {
   const ref = useRef<HTMLDivElement>(null);
@@ -10,10 +10,11 @@ export function Reveal({ children, delay = 0, className }: { children: ReactNode
     gsap.matchMedia().add(MOTION_OK, () => {
       gsap.from(ref.current, {
         autoAlpha: 0,
-        y: 32,
+        y: ENTER.y,
         delay,
-        duration: 0.8,
-        scrollTrigger: { trigger: ref.current, start: "top 85%", once: true },
+        duration: ENTER.duration,
+        ease: ENTER.ease,
+        scrollTrigger: { trigger: ref.current, start: ENTER.start, once: true },
       });
     });
   });

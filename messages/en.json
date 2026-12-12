@@ -2,5 +2,23 @@
   "language": "Language",
   "skip": "Skip to content",
   "nav": "Main",
-  "menu": "Menu"
+  "menu": "Menu",
+  "carousel": {
+    "previous": "Previous photo",
+    "next": "Next photo",
+    "pause": "Pause",
+    "play": "Play",
+    "photo": "Photo"
+  },
+  "contact": {
+    "title": "Contact us",
+    "name": "Name",
+    "email": "E-mail",
+    "message": "Message",
+    "send": "Send",
+    "sending": "Sending…",
+    "sent": "Thank you, your message was sent.",
+    "invalid": "Please check the fields and try again.",
+    "error": "Your message could not be sent. Write to us at"
+  }
 }
