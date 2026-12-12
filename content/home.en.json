@@ -1,0 +1,229 @@
+{
+  "slides": [
+    {
+      "image": "/images/home/slides/britcham-el-salvador.jpg",
+      "text": "We are an association with the purpose of promoting commercial relations between El Salvador and the United Kingdom.",
+      "cta": {
+        "label": "Learn more about us",
+        "href": "/en/about-us/"
+      },
+      "title": "BRITCHAM El Salvador"
+    },
+    {
+      "image": "/images/home/slides/el-manejo-de-riesgos-en-las-empresas-y-la-importancia-de-la-.jpg",
+      "text": "The Law of the Superintendence of Sanitary Regulation will enter into force on August 9, 2024, whose main objective will be the institutionalization of the new state authority and whose main attributions will be to grant sanitary registrationes, certify and/or monitor the marketing, import or export of products for human, animal and/or agricultural use and consumption, among other attributions, learn about this Law in the article prepared by\nElsy Elena Durán, partner and manager of Intellectual Property and Regulatory Affairs of Romero Pineda & Asociados, BRITCHAM’s member",
+      "cta": {
+        "label": "Discover it here",
+        "href": "/el-manejo-de-riesgos-en-las-empresas-y-la-importancia-de-la-implementacion-de-estrategias-para-la-sostenibilidad-empresarial/"
+      }
+    },
+    {
+      "image": "/images/home/slides/el-manejo-de-riesgos-en-las-empresas-y-la-importancia-de-la--2.jpg",
+      "text": "Descubre la importancia de una buena implementación de estrategias para una adecuada gestión de riesgos en el ámbito empresarial, artículo elaborado por la\nLicda. Ivonne Alejandra Medrano de Cader, Legal Sr. Manager, Legal & Corporate Affairs, de nuestro miembro La Constancia.",
+      "cta": {
+        "label": "Descúbrelo aquí",
+        "href": "/el-manejo-de-riesgos-en-las-empresas-y-la-importancia-de-la-implementacion-de-estrategias-para-la-sostenibilidad-empresarial/"
+      }
+    },
+    {
+      "image": "/images/home/slides/boletin-legal-enero-2024.jpg",
+      "text": "Conoce acerca de sucesos en temas de materia legal en El Salvador del mes de enero a través de nuestro Boletín Legal por parte de nuestro Comité Legal, elaborado por la\nLicda. Cosette Fuentes de Navarro Gerente Senior de Servicios Legales de Deloitte miembro BRITCHAM.",
+      "cta": {
+        "label": "Descúbrelo aquí",
+        "href": "/boletin-legal-enero-2024/"
+      }
+    },
+    {
+      "image": "/images/home/slides/events.jpg",
+      "text": "Learn about type of events",
+      "cta": {
+        "label": "See events",
+        "href": "/en/category/events/"
+      },
+      "title": "EVENTS"
+    },
+    {
+      "image": "/images/home/slides/doing-business.jpg",
+      "text": "Discover how to do business in Central America.",
+      "cta": {
+        "label": "See guide",
+        "href": "/docs/doing-business-centroamerica-2021.pdf"
+      },
+      "title": "DOING BUSINESS"
+    }
+  ],
+  "benefits": {
+    "title": "BRITCHAM El Salvador le agrega valor y apoya a su empresa a través de:",
+    "items": [
+      {
+        "image": "/images/home/beneficios/su-relacion-con-reino-unido-2.png",
+        "title": "Su relación con Reino Unido",
+        "text": "A través del flujo de intercambio comercial y de inversión resultante principalmente del Acuerdo de Asociación suscrito en enero del 2021"
+      },
+      {
+        "image": "/images/home/beneficios/redes-y-contactos-empresariales-2.png",
+        "title": "Redes y contactos empresariales",
+        "text": "Redes y contactos empresariales a nivel nacional, regional, latinoamericano y en el Reino Unido"
+      },
+      {
+        "image": "/images/home/beneficios/intercambio-de-conocimientos-2.png",
+        "title": "Intercambio de conocimientos",
+        "text": "Oportunidad de obtener y a la vez contribuir conocimientos por medio de nuestros comités sectoriales y publicaciones."
+      },
+      {
+        "image": "/images/home/beneficios/participacion-en-nuestros-eventos-2.png",
+        "title": "Participación en nuestros eventos",
+        "text": "Participación en nuestros eventos, al igual en los que se realicen con la Embajada Británica, y los que realicen nuestros aliados internacionales."
+      }
+    ]
+  },
+  "events": {
+    "title": "Our events",
+    "intro": "Events: past and ones in the works",
+    "items": [
+      {
+        "image": "/images/eventos/beyond-the-basics-impuesto-sobre-la-renta-2023.jpg",
+        "alt": "Beyond the Basics: Income Tax 2023",
+        "title": "Beyond the Basics: Income Tax 2023",
+        "href": "/en/beyond-the-basics-income-tax-2023/",
+        "details": "Date:\nApril 25th, 2024.\nTime:\n3:00 – 4:00 pm.\nBy Teams"
+      },
+      {
+        "image": "/images/eventos/womens-wellness.png",
+        "alt": "Women’s Wellness",
+        "title": "Women’s Wellness",
+        "href": "/en/womens-wellness-2/",
+        "details": "Date:\nMarch 21st, 2024.\nTime:\n8:30 – 11:30 am.\nPlace:\nHacienda de los Miranda"
+      },
+      {
+        "image": "/images/eventos/como-puede-aportar-la-sostenibilidad-al-exito-de-su-negocio.jpg",
+        "alt": "How the sustainability contribuite to the success of your business?",
+        "title": "How the sustainability contribuite to the success of your business?",
+        "href": "/en/how-the-sustainability-contribuite-to-the-success-of-your-business/",
+        "details": "Date:\nFebruary 1st, 2024.\nTime:\n9:00 – 10:00 am.\nBy Teams"
+      },
+      {
+        "image": "/images/eventos/networking-en-la-residencia-britanica.jpg",
+        "alt": "Networking in the British Residency",
+        "title": "Networking in the British Residency",
+        "href": "/en/networking-in-the-british-residency/",
+        "details": "Date:\nDecember 4th, 2023\nTime:\n5:30 pm – 7:30 pm.\nPlace:\nBritish Residency"
+      },
+      {
+        "image": "/images/eventos/facturacion-electronica-aspectos-a-considerar-para-su-implem.png",
+        "alt": "Electronic Invoicing: Aspects to consider for its implementation",
+        "title": "Electronic Invoicing: Aspects to consider for its implementation",
+        "href": "/en/electronic-invoicing-aspects-to-consider-for-its-implementation/",
+        "details": "Date:\nJuly 20, 2023\nTime:\n9:00 am – 10:30 am.\nBy Zoom."
+      },
+      {
+        "image": "/images/eventos/woman-leader-negotiator-bring-out-your-potential.jpeg",
+        "alt": "Woman, Leader & Negotiator: ¡Bring out your potential!",
+        "title": "Woman, Leader & Negotiator: ¡Bring out your potential!",
+        "href": "/en/woman-leader-negotiator-bring-out-your-potential/",
+        "details": "Date:\nMarch 22, 2023\nTime:\n9:00 am – 11:30 am.\nPlace:\nMuseo Nacional de Antropología (MUNA)"
+      }
+    ],
+    "more": {
+      "label": "MORE EVENTS",
+      "href": "/en/category/events/"
+    }
+  },
+  "committees": {
+    "title": "Learn about our committees",
+    "items": [
+      {
+        "image": "/images/comites/trade-investment.jpg",
+        "title": "Trade & Investment",
+        "text": "Apoya a nuestra membresía beneficiarse del Acuerdo de Asociación entre UK y El Salvador.",
+        "href": "/en/trade-investment/"
+      },
+      {
+        "image": "/images/comites/legal-2.jpg",
+        "title": "Legal",
+        "text": "Genera valor agregado e información relevante a la membresía sobre los temas legales de nuestro país.",
+        "href": "/en/legal-committee/"
+      },
+      {
+        "image": "/images/comites/innovation-technology.jpg",
+        "title": "Innovation & Technology",
+        "text": "Promueve la innovación y de avances tecnologicos aplicables a nuestro país.",
+        "href": "/en/innovation-technology/"
+      },
+      {
+        "image": "/images/comites/membership.jpg",
+        "title": "Membership",
+        "text": "Atraer, incorporar y retener miembros, aliados y patrocinadores.",
+        "href": "/en/membership-committee/"
+      },
+      {
+        "image": "/images/comites/esg-2.jpg",
+        "title": "ESG",
+        "text": "Promueve la responsabilidad social empresarial, sostenibilidad medioambiental, equidad, entre otros.",
+        "href": "/en/esg-en/"
+      },
+      {
+        "image": "/images/comites/taxes.jpg",
+        "title": "Taxes",
+        "text": "Activo seguimiento a la legislación tributaria y fiscal vigente de nuestro país.",
+        "href": "/en/taxes-en/"
+      }
+    ]
+  },
+  "news": {
+    "title": "BRITCHAM News",
+    "items": [
+      {
+        "image": "/images/noticias/extension-to-the-law-of-the-superintendence-of-sanitary-regu.jpg",
+        "alt": "Extension to the Law of the Superintendence of Sanitary Regulation",
+        "title": "Extension to the Law of the Superintendence of Sanitary Regulation",
+        "href": "/en/extension-to-the-law-of-the-superintendence-of-sanitary-regulation/",
+        "date": "17 Apr, 2024",
+        "excerpt": "Made by: Licda. Elsy Elena Durán member of the Legal Committee.Partner and Manager of Intellectual..."
+      },
+      {
+        "image": "/images/noticias/simplified-joint-stock-companies-facilitating-foreign-invest.jpg",
+        "alt": "Simplified Joint Stock Companies: Facilitating Foreign Investment in El Salvador",
+        "title": "Simplified Joint Stock Companies: Facilitating Foreign Investment in El Salvador",
+        "href": "/en/simplified-joint-stcok-companies-facilitating-foreign-investment-in-el-salvador/",
+        "date": "10 Apr, 2024",
+        "excerpt": "Made by: Lic. Pedro Cañas member of the Legal Committee.Director | Tax & Legal of Grant..."
+      },
+      {
+        "image": "/images/noticias/legal-newsletter-march-2024.jpg",
+        "alt": "Legal Newsletter – March 2024",
+        "title": "Legal Newsletter – March 2024",
+        "href": "/en/legal-newsletter-march-2024/",
+        "date": "3 Apr, 2024",
+        "excerpt": "Made by: Lic. Carlos Quintanilla Member of the Legal Committee.Partner of our member ÉCIJA.Conoce..."
+      },
+      {
+        "image": "/images/noticias/risk-management-in-companies-and-the-importance-of-implement.jpg",
+        "alt": "Risk management in companies and the importance of implementing strategies for business sustainability.",
+        "title": "Risk management in companies and the importance of implementing strategies for business sustainability.",
+        "href": "/en/risk-management-in-companies-and-the-importance-of-implementing-strategies-for-business-sustainability/",
+        "date": "7 Mar, 2024",
+        "excerpt": "Made by: Licda. Ivonne Medrano de Cader member of the Legal Committee.Legal Sr. Manager, Legal..."
+      },
+      {
+        "image": "/images/noticias/boletin-legal-septiembre-2024.jpg",
+        "alt": "Legal Newsletter – February 2024",
+        "title": "Legal Newsletter – February 2024",
+        "href": "/en/legal-newsletter-february-2024/",
+        "date": "28 Feb, 2024"
+      },
+      {
+        "image": "/images/noticias/artificial-intelligence-and-personal-data.png",
+        "alt": "Artificial Intelligence and Personal Data",
+        "title": "Artificial Intelligence and Personal Data",
+        "href": "/en/artificial-intelligence-and-personal-data/",
+        "date": "14 Feb, 2024",
+        "excerpt": "Made by: Lic. José Miguel Arévalo member of the Legal Committee.Head of Legal Affairs of our..."
+      }
+    ],
+    "more": {
+      "label": "MORE ARTICLES",
+      "href": "/en/category/britcham-news/"
+    }
+  }
+}

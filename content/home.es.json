@@ -1,0 +1,230 @@
+{
+  "slides": [
+    {
+      "image": "/images/home/slides/britcham-el-salvador.jpg",
+      "text": "Somos una asociación con el fin de promover relaciones comerciales entre El Salvador y el Reino Unido.",
+      "cta": {
+        "label": "Conozca más sobre nosotros",
+        "href": "/sobre-nosotros/"
+      },
+      "title": "BRITCHAM El Salvador"
+    },
+    {
+      "image": "/images/home/slides/boletin-legal-septiembre-2024.jpg",
+      "text": "Conoce los últimos sucesos en materia legal en El Salvador en el mes de septiembre a través de nuestro Boletín Legal realizado por el\nLic. Pedro Cañas, Director | Tax & Legal de Grant Thornton, empresa miembro de BRITCHAM.",
+      "cta": {
+        "label": "Descúbrelo aquí",
+        "href": "/boletin-legal-septiembre-2024/"
+      }
+    },
+    {
+      "image": null,
+      "text": "Cada vez compartimos más información en línea, lo que nos expone a riesgos como el fraude o el uso indebido de nuestra información. Por ello, la protección de datos personales es un tema de creciente importancia en la región y en todo el mundo. Conozca más en el artículo realizado por la\nLicda. Verónica Cerna, Especialista Regulatorio y Compliance de Movistar El Salvador, miembro BRITCHAM.",
+      "cta": {
+        "label": "Descúbrelo aquí",
+        "href": "/proteccion-de-datos-personales-un-compromiso-para-las-empresas/"
+      }
+    },
+    {
+      "image": null,
+      "text": "El mundo está cada vez más atraído por la adopción de la tecnología blockchain, en entornos en los que se requieren registros verificables y a prueba de manipulaciones, lo que ha despertado el interés en la capacidad del blockchain para facilitar contratos electrónicos, conoce más en el artículo realizado por\nJosé Miguel Arévalo, Head of Legal Affairs de Applaudo, empresa miembro de BRITCHAM.",
+      "cta": {
+        "label": "Descúbrelo aquí",
+        "href": "/blockchain-como-firma-electronica/"
+      }
+    },
+    {
+      "image": "/images/home/slides/eventos.jpg",
+      "text": "Conozca más sobre todos nuestros eventos que realizamos",
+      "cta": {
+        "label": "Ver eventos",
+        "href": "/category/eventos/"
+      },
+      "title": "EVENTOS"
+    },
+    {
+      "image": "/images/home/slides/doing-business.jpg",
+      "text": "Descubre como hacer negocios en Centroamérica.",
+      "cta": {
+        "label": "Ver guía",
+        "href": "/docs/doing-business-centroamerica-2021.pdf"
+      },
+      "title": "DOING BUSINESS"
+    }
+  ],
+  "benefits": {
+    "title": "BRITCHAM El Salvador le agrega valor y apoya a su empresa a través de:",
+    "items": [
+      {
+        "image": "/images/home/beneficios/su-relacion-con-reino-unido.png",
+        "title": "Su relación con Reino Unido",
+        "text": "A través del flujo de intercambio comercial y de inversión resultante principalmente del Acuerdo de Asociación suscrito en enero del 2021"
+      },
+      {
+        "image": "/images/home/beneficios/redes-y-contactos-empresariales.png",
+        "title": "Redes y contactos empresariales",
+        "text": "Redes y contactos empresariales a nivel nacional, regional, latinoamericano y en el Reino Unido"
+      },
+      {
+        "image": "/images/home/beneficios/intercambio-de-conocimientos.png",
+        "title": "Intercambio de conocimientos",
+        "text": "Oportunidad de obtener y a la vez contribuir conocimientos por medio de nuestros comités sectoriales y publicaciones."
+      },
+      {
+        "image": "/images/home/beneficios/participacion-en-nuestros-eventos.png",
+        "title": "Participación en nuestros eventos",
+        "text": "Participación en nuestros eventos, al igual en los que se realicen con la Embajada Británica, y los que realicen nuestros aliados internacionales."
+      }
+    ]
+  },
+  "events": {
+    "title": "Nuestros Eventos",
+    "intro": "Eventos que estamos preparando y los que hemos realizado",
+    "items": [
+      {
+        "image": "/images/eventos/british-music-festival.png",
+        "alt": "British Music Festival",
+        "title": "British Music Festival",
+        "href": "/british-music-festival/",
+        "details": "Fecha:\njueves 29 de agosto de 2024.\nInicios de tributos:\n7:00 pm.\nLugar:\nBar Republik."
+      },
+      {
+        "image": "/images/eventos/beyond-the-basics-impuesto-sobre-la-renta-2023.jpg",
+        "alt": "Beyond the basics: Impuesto Sobre la Renta 2023",
+        "title": "Beyond the basics: Impuesto Sobre la Renta 2023",
+        "href": "/beyond-the-basics-impuesto-sobre-la-renta-2023/",
+        "details": "Fecha:\n25 de abril de 2024.\nHora:\n3:00 – 4:00 pm.\nVía Teams"
+      },
+      {
+        "image": "/images/eventos/womens-wellness.png",
+        "alt": "Women’s Wellness",
+        "title": "Women’s Wellness",
+        "href": "/womens-wellness/",
+        "details": "Fecha:\n21 de marzo de 2024.\nHora:\n8:30 – 11:30 am.\nLugar:\nHacienda de los Miranda"
+      },
+      {
+        "image": "/images/eventos/como-puede-aportar-la-sostenibilidad-al-exito-de-su-negocio.jpg",
+        "alt": "¿Cómo puede aportar la sostenibilidad al éxito de su negocio?",
+        "title": "¿Cómo puede aportar la sostenibilidad al éxito de su negocio?",
+        "href": "/como-puede-aportar-la-sostenibilidad-al-exito-de-su-negocio/",
+        "details": "Fecha:\n01 de Febrero de 2024.\nHora:\n9:00 am – 10:00 am.\nVía Teams"
+      },
+      {
+        "image": "/images/eventos/networking-en-la-residencia-britanica.jpg",
+        "alt": "Networking en la residencia británica",
+        "title": "Networking en la residencia británica",
+        "href": "/networking-en-la-residencia-britanica/",
+        "details": "Fecha:\n04 de diciembre de 2023.\nHora:\n5:30 pm – 7:30 pm.\nLugar:\nResidencia Británica."
+      },
+      {
+        "image": "/images/eventos/facturacion-electronica-aspectos-a-considerar-para-su-implem.png",
+        "alt": "Facturación Electrónica: Aspectos a considerar para su implementación",
+        "title": "Facturación Electrónica: Aspectos a considerar para su implementación",
+        "href": "/facturacion-electronica-aspectos-a-considerar-para-su-implementacion/",
+        "details": "Fecha:\n20 de julio de 2023.\nHora:\n9:00 am – 10:30 am.\nVía Zoom."
+      }
+    ],
+    "more": {
+      "label": "MÁS EVENTOS",
+      "href": "/category/eventos/"
+    }
+  },
+  "committees": {
+    "title": "Conoce sobre nuestros comites",
+    "items": [
+      {
+        "image": "/images/comites/comercio-e-inversion.jpg",
+        "title": "Comercio e Inversión",
+        "text": "Apoya a nuestra membresía beneficiarse del Acuerdo de Asociación entre UK y El Salvador.",
+        "href": "/comite-de-comercio-e-inversion/"
+      },
+      {
+        "image": "/images/comites/legal.jpg",
+        "title": "Legal",
+        "text": "Genera valor agregado e información relevante a la membresía sobre los temas legales de nuestro país.",
+        "href": "/comite-legal/"
+      },
+      {
+        "image": "/images/comites/innovacion-y-tecnologia.jpg",
+        "title": "Innovación y Tecnología",
+        "text": "Promueve la innovación y de avances tecnologicos aplicables a nuestro país.",
+        "href": "/comite-de-innovacion-y-tecnologia/"
+      },
+      {
+        "image": "/images/comites/membresia.jpg",
+        "title": "Membresía",
+        "text": "Atraer, incorporar y retener miembros, aliados y patrocinadores.",
+        "href": "/comite-de-membresia/"
+      },
+      {
+        "image": "/images/comites/esg.jpg",
+        "title": "ESG",
+        "text": "Promueve la responsabilidad social empresarial, sostenibilidad medioambiental, equidad, entre otros.",
+        "href": "/comite-de-esg/"
+      },
+      {
+        "image": "/images/comites/impuestos.jpg",
+        "title": "Impuestos",
+        "text": "Activo seguimiento a la legislación tributaria y fiscal vigente de nuestro país.",
+        "href": "/comite-de-impuestos/"
+      }
+    ]
+  },
+  "news": {
+    "title": "BRITCHAM News",
+    "items": [
+      {
+        "image": "/images/noticias/cambios-relevantes-para-la-presentacion-de-la-declaracion-an.jpg",
+        "alt": "Cambios relevantes para la presentación de la Declaración Anual de Impuesto sobre la Renta 2024",
+        "title": "Cambios relevantes para la presentación de la Declaración Anual de Impuesto sobre la Renta 2024",
+        "href": "/cambios-relevantes-para-la-presentacion-de-la-declaracion-anual-de-impuesto-sobre-la-renta-2024/",
+        "date": "19 Mar, 2025",
+        "excerpt": "Elaborado por: Lic. Jhonny Flores, Gerente Senior | Impuestos y Servicios Legales de Deloitte,..."
+      },
+      {
+        "image": "/images/noticias/nueva-guia-tributaria-para-identificar-paraisos-fiscales-y-t.jpg",
+        "alt": "Nueva Guía Tributaria para Identificar Paraísos Fiscales y Territorios de Baja o Nula Tributación",
+        "title": "Nueva Guía Tributaria para Identificar Paraísos Fiscales y Territorios de Baja o Nula Tributación",
+        "href": "/nueva-guia-tributaria-para-identificar-paraisos-fiscales-y-territorios-de-baja-o-nula-tributacion/",
+        "date": "25 Feb, 2025",
+        "excerpt": "Elaborado por: Lic. William Escobar, Asociado Senior | Impuestos, Consortium Legal, empresa..."
+      },
+      {
+        "image": "/images/noticias/nuevos-requisitos-para-la-emision-de-facturas-fisicas-y-elec.png",
+        "alt": "Nuevos Requisitos para la Emisión de Facturas Físicas y Electrónicas",
+        "title": "Nuevos Requisitos para la Emisión de Facturas Físicas y Electrónicas",
+        "href": "/nuevos-requisitos-para-la-emision-de-facturas-fisicas-y-electronicas/",
+        "date": "24 Ene, 2025",
+        "excerpt": "Elaborado por: Lic. William Escobar, Asociado Senior | Impuestos, Consortium Legal, empresa..."
+      },
+      {
+        "image": "/images/noticias/boletin-legal-septiembre-2024.jpg",
+        "alt": "Boletín Legal – Septiembre 2024",
+        "title": "Boletín Legal – Septiembre 2024",
+        "href": "/boletin-legal-septiembre-2024/",
+        "date": "2 Oct, 2024",
+        "excerpt": "Elaborado por: Lic. Pedro Cañas, Director | Tax & Legal de Grant Thornton, empresa miembro de..."
+      },
+      {
+        "image": "/images/noticias/proteccion-de-datos-personales-un-compromiso-para-las-empres.jpg",
+        "alt": "Protección de datos personales, un compromiso para las empresas",
+        "title": "Protección de datos personales, un compromiso para las empresas",
+        "href": "/proteccion-de-datos-personales-un-compromiso-para-las-empresas/",
+        "date": "26 Sep, 2024",
+        "excerpt": "Elaborado por: Licda. Verónica Cerna, Especialista Regulatorio y Compliance de Movistar El..."
+      },
+      {
+        "image": "/images/noticias/blockchain-como-firma-electronica.jpg",
+        "alt": "¿Blockchain como firma electrónica?",
+        "title": "¿Blockchain como firma electrónica?",
+        "href": "/blockchain-como-firma-electronica/",
+        "date": "19 Sep, 2024",
+        "excerpt": "Elaborado por: José Miguel Arévalo, Head of Legal Affairs de Applaudo miembro BRITCHAM.El mundo..."
+      }
+    ],
+    "more": {
+      "label": "MÁS ARTÍCULOS",
+      "href": "/category/noticias/"
+    }
+  }
+}
