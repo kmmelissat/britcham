@@ -21,3 +21,9 @@
 
 ## Cambios de enlaces respecto al original
 - En el home en inglés, "Learn more about us", "MORE EVENTS" y "MORE ARTICLES" apuntaban a páginas en español; ahora apuntan a sus equivalentes en inglés.
+
+# Membresía
+
+- Textos copiados tal cual; falta que la cámara confirme estas correcciones: "Que ofrecemos" (sin tilde), "una mayor protagonismo", "relationships are build".
+- El inglés no coincide con el español: la elegibilidad omite el resto de Latinoamérica y el Caribe, y dice "Academia Británica Salvadoreña" en vez de "Cuscatleca".
+- La página actual no tiene botón ni formulario de afiliación; solo el formulario general "Contáctenos".

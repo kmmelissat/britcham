@@ -1,0 +1,132 @@
+{
+  "es": {
+    "title": "Membresía",
+    "benefits": {
+      "title": "Que ofrecemos",
+      "items": [
+        {
+          "title": "Expandir su red de contactos",
+          "text": [
+            "Nosotros reconocemos que las relaciones de negocios están formadas a nivel personal, y nuestro objetivo es facilitar este proceso a través de actividades de negocios y eventos que organizamos en conjunto con la Embajada Británica y otros aliados. Ya sea que esté buscando expandir su círculo de contactos o comenzar a construir uno, nuestra variedad de negocios, reuniones informativas, eventos con ponentes invitados y eventos sociales, proveen una plataforma para crear redes y relaciones de negocio."
+          ]
+        },
+        {
+          "title": "Promover su marca",
+          "text": [
+            "La membresía en BRITCHAM El Salvador le da acceso a oportunidades para la promoción de su marca y mejorar su perfil a través del patrocinio, la publicidad y nuestros canales comunicación en línea. Existen oportunidades para una mayor protagonismo, como participar como ponente /orador en uno de nuestros eventos, dependiendo de su período como miembro y de la política de BRITCHAM El Salvador. También puede realzar la reputación de su empresa como miembro activo de la comunidad empresarial británica / salvadoreña utilizando el logotipo de «Miembro orgulloso de la Cámara de Comercio Británico Salvadoreña» para usar en su sitio web, artículos de papelería y materiales de marketing (para el uso de nuestro logo debe obtenerse previamente la autorización de nuestro Comité de Membresía, Eventos y Comunicaciones)."
+          ]
+        },
+        {
+          "title": "Acceso a información",
+          "text": [
+            "Lo mantenemos actualizado con información y sesiones informativas sobre temas relevantes para el desarrollo de su negocio. Por ejemplo, las actualizaciones sobre temas regulatorios, económicos, fiscales y legales están disponibles en nuestro sitio web. Nuestra estrecha colaboración con la Embajada Británica y el DBT (Department for Business and Trade) nos da acceso a misiones comerciales y empresas del Reino Unido que buscan oportunidades de asociación con empresas salvadoreñas y británicas. Como miembros, le damos acceso prioritario a dicha información."
+          ]
+        },
+        {
+          "title": "Acceso a mercados regionales",
+          "text": [
+            "BRITCHAM El Salvador, conjuntamente con nuestras cámaras británicas colegas de Guatemala, Costa Rica y Panamá, es una de las 4 fundadoras de la Unión de Cámaras Británicas de Centroamérica y Panamá. Además, participa como invitada en la Asociación de Cámaras de Comercio Británicas en América Latina y el Caribe (BritLac) que incluye unas quince Britcham adicionales. Los miembros que deseen expandir su alcance en los mercados de la región CA/LATAM pueden aprovechar los beneficios recíprocos que establezcamos con otras cámaras y grupos empresariales británicos que forman parte de la Unión de Cámaras Británicas de Centroamérica y Panamá y red BritLac. Estos beneficios pueden incluir la posibilidad de asistir a eventos y anunciarse en revistas y directorios de la Cámara a tarifas para miembros, así como el acceso a diversos servicios comerciales."
+          ]
+        },
+        {
+          "title": "Agregue valor a su empresa",
+          "text": [
+            "Nuestro objetivo es apoyar los intereses de nuestros socios al crear oportunidades para el networking, ofreciéndoles información útil, capacitación práctica y fortaleciendo su imagen corporativa."
+          ]
+        }
+      ]
+    },
+    "eligibility": "Membresía abierta a empresas, empresarios y profesionales de El Salvador, Reino Unido, Centro América, el resto de Latinoamérica y el Caribe. Así mismo a exalumnos de la Academia Británica Cuscatleca y becarios Chevening",
+    "plans": [
+      {
+        "name": "Empresas",
+        "image": "/images/membresia/empresas.png",
+        "annual": "$720 + IVA",
+        "monthly": "$60 mensual + IVA",
+        "note": "Se brinda un incentivo de pagar US $700.00 + IVA si se realiza un solo pago."
+      },
+      {
+        "name": "Personas Naturales",
+        "image": "/images/membresia/personas-naturales.png",
+        "annual": "$300 + IVA",
+        "monthly": "$25 mensual + IVA",
+        "note": "Se brinda incentivo de pagar US$275.00 + IVA si se realiza un solo pago"
+      },
+      {
+        "name": "Exalumnos Academia Británica Cuscatleca / Becarios Chevening",
+        "image": "/images/membresia/exalumnos-becarios.png",
+        "annual": "$ 48 + IVA",
+        "monthly": "$4 mensual + IVA",
+        "note": "* El pago anual se contabiliza desde la fecha de ingreso del socio a la cámara."
+      }
+    ]
+  },
+  "en": {
+    "title": "Membership",
+    "benefits": {
+      "title": "What we offer",
+      "items": [
+        {
+          "title": "Expanding your network",
+          "text": [
+            "We recognize that business relationships are build on a personal level, and we aim to facilitate this process through business activities and events organized in conjunction with the British Embassy and other partners. Whether you’re looking to expand your circle of contacts or start building one, our variety of businesses briefings, guest speaker events, and social events provide a platform for networking and business relationships."
+          ]
+        },
+        {
+          "title": "Promote your brand",
+          "text": [
+            "BRITCHAM El Salvador gives you access to opportunities to promote your brand and improve your profile through sponsorship, advertising and our online communication channels.",
+            "There are opportunities for wider exposure, such as participating as a speaker at one of our events.",
+            "You can also enhance your company’s reputation as an active member of the British / Salvadoran business community by using the “Proud Member of the British Chamber of Commerce of El Salvador” logo on your website, stationery and marketing materials (to use our logo the members must obtain an authorization of our Membership, Events and Communications Committee)."
+          ]
+        },
+        {
+          "title": "Access to information",
+          "text": [
+            "We keep you updated with information and briefings on relevant topics to the development of your business. For example, updates on regulatory, economic, tax and legal matters are available on our website.",
+            "Our close collaboration with the British Embassy and the DBT (Department for Business and Trade) gives us access to UK trade missions and companies seeking partnership opportunities with Salvadoran and British companies. As members, we give you priority access to such information."
+          ]
+        },
+        {
+          "title": "Access to regional markets",
+          "text": [
+            "BRITCHAM El Salvador, together with British Chambers from Guatemala, Costa Rica and Panama, is one of the founders of the Union of British Chambers of Central America and Panama.",
+            "In addition, we participate as a guest in the Association of British Chambers of Commerce in Latin America and the Caribbean (BritLac) which includes fifteen Britchams.",
+            "Members who wish to expand their reach in the markets of the CA / LATAM region can take advantage of the reciprocal benefits to be established with other British chambers and business groups part of the BritLac network.",
+            "These benefits may include the ability to attend events and advertise in Chamber magazines and directories at member rates, as well as access to various business services."
+          ]
+        },
+        {
+          "title": "Add value to your business",
+          "text": [
+            "Our aim is to support the interests of our partners by creating networking opportunities, providing them with useful information, practical training and strengthening their corporate image."
+          ]
+        }
+      ]
+    },
+    "eligibility": "Membership is open to companies, entrepreneurs and professionals from El Salvador, the United Kingdom and Central America, as well as alumni of the Academia Británica Salvadoreña (British School) and Chevening scholars.",
+    "plans": [
+      {
+        "name": "Companies",
+        "image": "/images/membresia/empresas.png",
+        "annual": "$720 + VAT",
+        "monthly": "monthly fee: $60.00 + VAT",
+        "note": "Special rate for single payment: $700.00 + VAT."
+      },
+      {
+        "name": "Natural person",
+        "image": "/images/membresia/personas-naturales.png",
+        "annual": "$300 + VAT",
+        "monthly": "monthly fee: $25.00 + VAT",
+        "note": "Special rate for single payment: $275.00 + VAT"
+      },
+      {
+        "name": "British Academy Alumni and Chevening Scholars",
+        "image": "/images/membresia/exalumnos-becarios.png",
+        "annual": "$48 + VAT",
+        "monthly": "monthly fee: $4.00 + VAT",
+        "note": "* The annual payment is recorded from the date of entry of the member to the chamber."
+      }
+    ]
+  }
+}

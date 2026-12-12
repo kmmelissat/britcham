@@ -9,6 +9,7 @@ export const routing = defineRouting({
   localeCookie: false,
   pathnames: {
     "/": { es: "/", en: "/home" },
+    "/membership": { es: "/membresia-es", en: "/membership" },
     "/playground": "/playground",
   },
 });

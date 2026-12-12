@@ -3,6 +3,8 @@ import createNextIntlPlugin from "next-intl/plugin";
 
 const nextConfig: NextConfig = {
   trailingSlash: true,
+  // Serve images as they are: the Vercel image optimization quota is used up.
+  images: { unoptimized: true },
   turbopack: {
     rules: {
       "*.css": { loaders: ["@tailwindcss/turbopack"], as: "*.css" },
