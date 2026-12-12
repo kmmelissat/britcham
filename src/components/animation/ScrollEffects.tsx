@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, type PointerEvent, type ReactNode } from "react";
-import { gsap, MOTION_OK, SplitText, useGSAP } from "@/lib/gsap";
+import { gsap, MOTION_OK, useGSAP } from "@/lib/gsap";
 
 type Props = { children: ReactNode; className?: string };
 
@@ -21,23 +21,6 @@ export function ExpandPanel({ children, className }: Props) {
     <div ref={ref} className={className}>
       {children}
     </div>
-  );
-}
-
-/** Heading whose words light up as the reader scrolls through it. */
-export function ScrubHeading({ text, className }: { text: string; className?: string }) {
-  const ref = useRef<HTMLHeadingElement>(null);
-  useGSAP(() => {
-    gsap.matchMedia().add(MOTION_OK, () => {
-      const split = SplitText.create(ref.current, { type: "words" });
-      gsap.fromTo(split.words, { opacity: 0.15 }, { opacity: 1, stagger: 0.1, ease: "none", scrollTrigger: { trigger: ref.current, start: "top 90%", end: "top 40%", scrub: true } });
-      return () => split.revert();
-    });
-  });
-  return (
-    <h2 ref={ref} className={className}>
-      {text}
-    </h2>
   );
 }
 
@@ -68,28 +51,6 @@ export function ScrubImage({ children, className }: Props) {
     <div ref={ref} className={className}>
       <div className="absolute inset-0">{children}</div>
     </div>
-  );
-}
-
-/** Cards that pile up with CSS sticky; each one shrinks a little as the next covers it. */
-export function StackCards({ children, className }: Props) {
-  const ref = useRef<HTMLUListElement>(null);
-  useGSAP(() => {
-    gsap.matchMedia().add(MOTION_OK, () => {
-      const cards = Array.from(ref.current!.children) as HTMLElement[];
-      cards.slice(0, -1).forEach((card, i) => {
-        gsap.to(card.firstElementChild, {
-          scale: 1 - (cards.length - 1 - i) * 0.03,
-          ease: "none",
-          scrollTrigger: { trigger: cards[i + 1], start: "top 85%", end: "top 25%", scrub: true },
-        });
-      });
-    });
-  });
-  return (
-    <ul ref={ref} className={className}>
-      {children}
-    </ul>
   );
 }
 
