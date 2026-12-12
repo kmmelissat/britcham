@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { ScrubImage } from "@/components/animation/ScrollEffects";
 import { Reveal } from "@/components/animation/Reveal";
 import { SplitHeading } from "@/components/animation/SplitHeading";
 import type { Slide } from "@content/types";
@@ -9,9 +10,9 @@ export function Guide({ slide }: { slide: Slide }) {
     <section className="section">
       <div className="container-page grid items-center gap-10 lg:grid-cols-2 lg:gap-16">
         {slide.image && (
-          <Reveal className="relative aspect-[3/2] overflow-hidden">
+          <ScrubImage className="relative aspect-[3/2] overflow-hidden rounded-3xl">
             <Image src={slide.image} alt="" fill sizes="(min-width: 1024px) 50vw, 100vw" className="object-cover" />
-          </Reveal>
+          </ScrubImage>
         )}
         <div>
           <SplitHeading text={slide.title ?? ""} className="section-title" />

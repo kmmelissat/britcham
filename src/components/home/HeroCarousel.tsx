@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useEffect, useState, useSyncExternalStore } from "react";
+import { ScrubImage } from "@/components/animation/ScrollEffects";
 import { MOTION_OK } from "@/lib/gsap";
 
 export type Photo = { src: string; position?: string };
@@ -33,6 +34,7 @@ export function HeroCarousel({ photos, labels }: { photos: Photo[]; labels: Labe
 
   return (
     <>
+      <ScrubImage className="absolute inset-0">
       <div aria-hidden className="hero-zoom absolute inset-0">
         {photos.map((photo, i) => (
           <div key={photo.src} className={`absolute inset-0 transition-opacity duration-1000 ${i === index ? "opacity-100" : "opacity-0"}`}>
@@ -49,6 +51,7 @@ export function HeroCarousel({ photos, labels }: { photos: Photo[]; labels: Labe
         ))}
         <div className="absolute inset-0 bg-gradient-to-t from-navy/80 to-transparent to-25%" />
       </div>
+      </ScrubImage>
 
       <div className="absolute inset-x-0 bottom-4 flex items-center justify-center gap-3 text-white">
         <button type="button" className={button} onClick={() => go(index - 1)} aria-label={labels.previous}>

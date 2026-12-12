@@ -1,4 +1,5 @@
 import { useTranslations } from "next-intl";
+import { ScrollAway } from "@/components/animation/ScrollEffects";
 import { SplitHeading } from "@/components/animation/SplitHeading";
 import type { Slide } from "@content/types";
 import { HeroCarousel, type Photo } from "./HeroCarousel";
@@ -18,10 +19,10 @@ export function Hero({ slide }: { slide: Slide }) {
   return (
     <section className="relative flex min-h-[calc(100svh-5rem-1px)] flex-col overflow-hidden border-b-[6px] border-red bg-navy text-white">
       <div className="grid flex-1 grid-rows-[auto_1fr] lg:grid-cols-[minmax(26rem,1fr)_2fr] lg:grid-rows-1">
-        <div className="flex flex-col justify-center px-5 py-8 sm:px-8 sm:py-16 lg:pl-12 lg:pr-6 2xl:pl-20">
+        <ScrollAway className="flex flex-col justify-center px-5 py-8 sm:px-8 sm:py-16 lg:pl-12 lg:pr-6 2xl:pl-20">
           <SplitHeading as="h1" text={slide.title ?? ""} className="text-4xl font-bold leading-[1.05] tracking-tight sm:text-5xl xl:text-6xl" />
           <p className="hero-rise mt-4 max-w-md text-base leading-relaxed text-white/85 [--delay:0.35s] sm:mt-6 sm:text-lg">{slide.text}</p>
-        </div>
+        </ScrollAway>
         <div className="relative min-h-64 overflow-hidden lg:[clip-path:polygon(10%_0,100%_0,100%_100%,0_100%)]">
           <div className="hero-wipe absolute inset-0 overflow-hidden">
             <HeroCarousel photos={photos} labels={labels} />
